@@ -1,0 +1,24 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+dist/
+
+# Local configuration / secrets
+.env
+
+# Test logs and temporary outputs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sample and test run results
+sample_results*.md
+psych_sample_results.md
+composite_results.md
+
+# Editor folders
+.vscode/
+.idea/
+.DS_Store
